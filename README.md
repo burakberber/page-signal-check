@@ -2,6 +2,10 @@
 
 Check the HTML a visitor receives after redirects. Spot an accidental staging directive, a canonical pointing to a different page, or a missing heading before a release.
 
+## Technical SEO with Python
+
+[Compare canonical and noindex examples](https://burakberber.github.io/canonical-check.html). For a repeatable data quality check, save the JSON output before and after a release. Compare the same URLs to identify changes in the HTML delivered by the server.
+
 ## Quick start
 
 Use Python 3.9+ with the standard library. Run locally with trusted public URLs.
